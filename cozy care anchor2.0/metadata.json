@@ -1,0 +1,6 @@
+{
+  "name": "The Anxiety Anchor",
+  "description": "A mindful space to protect your peace from digital urgency, intercept double-texting impulses, log impermanence reminders, and run objective reality checks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
